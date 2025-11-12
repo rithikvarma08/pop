@@ -1,0 +1,5 @@
+{
+  "name": "AI Code Reviewer & Learning Assistant",
+  "description": "An interactive platform for students to get their code reviewed by AI. It provides feedback on errors, optimizations, quality scores, and offers a chat-based assistant to explain concepts. The app also includes a plagiarism checker and a dashboard to track progress.",
+  "requestFramePermissions": []
+}
